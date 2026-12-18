@@ -30,10 +30,10 @@ list:
     title: Structured Parallelism for Diffusion Language Models
     authors: O. Zekri, N. Boullé, and A. Korba
     venue: submitted
-  - year: 2026
-    title: "The Geometry of Ignorance: LLMs Know When to Temper Bayesian Priors"
+  - year: 2027
+    title: LLM Priors and the Direction of Ignorance
     authors: T. J.B. Liu, J. Bao, Y. Liu, G. Arora, N. Boullé, R. Sarfati, and C. J. Earls
-    venue: arXiv preprint
+    venue: ICLR (2027)
     arxiv: https://arxiv.org/abs/2609.02959
   - year: 2026
     title: Conformal Uncertainty Quantification Guarantees for Neural Operators
@@ -64,6 +64,7 @@ list:
     title: "Gibbs Gradient Descent: A Langevin Approach to Optimization"
     authors: O. Zekri, A. Korba, and N. Boullé
     venue: NeurIPS (2026)
+    arxiv: https://openreview.net/forum?id=LFrMGs6Z6P
   - year: 2026
     title: "Trustworthy Koopman Operator Learning: Invariance Diagnostics and Error Bounds"
     authors: G. Conradie, N. Boullé, J.-C. Loiseau, S. L. Brunton, and M. J. Colbrook
